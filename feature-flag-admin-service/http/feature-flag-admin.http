@@ -1,0 +1,21 @@
+### Create or update feature flag
+POST http://localhost:8080/api/v1/featureflag
+Content-Type: application/json
+
+{
+  "featureKey": "new_checkout_flow",
+  "clientId": "1",
+  "enabled": true
+}
+
+###
+
+### Validation error example
+POST http://localhost:8080/api/v1/featureflag
+Content-Type: application/json
+
+{
+  "featureKey": "",
+  "clientId": "",
+  "enabled": true
+}
